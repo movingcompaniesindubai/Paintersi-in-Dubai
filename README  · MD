@@ -1,0 +1,36 @@
+# Painters Of Dubai
+
+A single-page, animated, luxury-themed website about **painters in Dubai**.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `index.html` | Page design, article, illustrations and animations |
+| `robots.txt` | Allows search engines to crawl and points to the sitemap |
+| `sitemap.xml` | Lists the page for search engines |
+| `README.md` | Project notes |
+
+## Features
+
+- Responsive emerald, gold and ivory theme
+- Semantic HTML with one H1 and structured H2/H3 headings
+- Inline SVG illustrations (no external image files to break)
+- Animated hero, scroll reveal, progress bar and hover effects
+- Respects the "reduced motion" accessibility setting
+- Article structured data (JSON-LD)
+
+## Before publishing
+
+1. Replace `https://YOUR-DOMAIN.com/` in `robots.txt` and `sitemap.xml` with the address where this site is hosted.
+2. Upload all files to the root folder of the site.
+3. Open the site on mobile and desktop to check it.
+4. Submit the sitemap in Google Search Console.
+
+## Hosting on GitHub Pages
+
+1. Create a repository and upload the files.
+2. Go to **Settings → Pages**.
+3. Choose **Deploy from a branch**, then select `main` and `/ (root)`.
+
+Note: on a project site (`username.github.io/repo-name/`), crawlers do not read `robots.txt` from the sub-folder. Submit the sitemap in Search Console instead.
